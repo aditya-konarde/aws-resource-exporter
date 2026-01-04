@@ -8,6 +8,6 @@ require (
 	github.com/prometheus/common v0.4.1
 	github.com/prometheus/procfs v0.0.2 // indirect
 	github.com/stretchr/testify v1.3.0 // indirect
-	golang.org/x/text v0.3.2 // indirect
+	golang.org/x/text v0.3.8 // indirect
 	gopkg.in/alecthomas/kingpin.v2 v2.2.6
 )
